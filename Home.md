@@ -27,6 +27,7 @@ The code of the controller can be found [here](https://github.com/rachanasrib/ex
 * action_allowed?
 * edit
 * update
+* user_params (But this is a private method. And private methods are not tested directly. They are considered an implementation detail.)
 
 ### Test Frame for submission records controller
 In the case of controllers, unit testing is about testing the functional logic.
