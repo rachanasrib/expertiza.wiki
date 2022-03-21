@@ -196,7 +196,7 @@ end
 ```
 
 ## Results
-We covered 2 methods under submission records controller and 3 methods under profile controller, we covered all edge cases under these methods.
+We covered 2 methods under submission records controller and 3 methods under profile controller, we covered all edge cases under these methods. The [coverage](https://drive.google.com/file/d/1HqOYA3rd6C2VvHE3ruK4fnajeW8_DIEv/view?usp=sharing) for submission records controller is 91.67% and the [coverage](https://drive.google.com/file/d/1gaZqvKA2VQ_QjKloMrT_CDC1LxBcmip_/view?usp=sharing) for profile controller is 95.83%
 
 ## Related Links
 A video of all tests running can be seen [here](https://drive.google.com/file/d/1RxyzDXOfrVPjQ8ShC8c6G23Pa4ABiPTA/view)  
