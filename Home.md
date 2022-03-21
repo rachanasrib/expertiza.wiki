@@ -101,7 +101,7 @@ end
 ```
 
 ### Test Frame for profile controller
-1. action_allowed? - It checks if a user is logged in or not.
+1. action_allowed? - It checks if a user is logged in or not.  
 Code snippet:
 ```
 describe '#action_allowed?' do
@@ -119,7 +119,7 @@ describe '#action_allowed?' do
     end
 end
 ```
-2. edit - This action is called in the process of editing a profile
+2. edit - This action is called in the process of editing a profile.  
 Code snippet:
 
 ```
@@ -134,7 +134,7 @@ describe '#edit' do
     end
 end
 ```
-3. update - This action is called in the process of updating a profile
+3. update - This action is called in the process of updating a profile.  
 Code snippet:
 ```
 describe '#update' do
