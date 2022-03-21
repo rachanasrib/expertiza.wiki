@@ -4,33 +4,33 @@ Expertiza is an open source Ruby on Rails framework which benefits both instruct
 # Description about project
 This Expertiza OSS project E2208 is adding unit tests for submission_records_controller.rb, profile_controller.rb
 
-## Files Involved
-submission_records_controller.rb submission_records_controller_spec.rb profile_controller.rb profile_controller_spec.rb
+### Files Involved
+submission_records_controller.rb, submission_records_controller_spec.rb, profile_controller.rb, profile_controller_spec.rb
 
-## Running Tests
+### Running Tests
 ```
   rspec ./spec/controllers/submission_records_controller_spec.rb
   rspec ./spec/controllers/profile_controller_spec.rb
 ```
 
 # Test Plan
-## Submission Records Controller Methods
+### Submission Records Controller Methods
 The code of the controller can be found [here](https://github.com/rachanasrib/expertiza/blob/controller-testcases/app/controllers/submission_records_controller.rb). The methods are:
 * action_allowed?
 * index
 
-## Profile Controller Methods
+### Profile Controller Methods
 The code of the controller can be found here. The methods are:
 * action_allowed?
 * edit
 * update
 
-## Test Frame for submission records controller
+### Test Frame for submission records controller
 In the case of controllers, unit testing is about testing the functional logic.
 1. index 
 Code snippet:
 ```
-describe '/#index' do
+describe '#index' do
     it 'call index method' do
       params = { team_id: 27158 }
       allow(AssignmentTeam).to receive(:find).with(any_args).and_return(team)
@@ -44,7 +44,7 @@ end
 2. action_allowed?
 Code snippet:
 ```
-describe '/#action_allowed?' do
+describe '#action_allowed?' do
     before(:each) do
       controller.params = { team_id: '27158' }
       allow(AssignmentTeam).to receive(:find).with('27158').and_return(team)
@@ -97,11 +97,11 @@ describe '/#action_allowed?' do
 end
 ```
 
-Test Frame for profile controller
+### Test Frame for profile controller
 1. action_allowed?
 Code snippet:
 ```
-describe '/#action_allowed?' do
+describe '#action_allowed?' do
     context 'when someone is logged in' do
       it 'allows certain action' do
         stub_current_user(instructor1, instructor1.role.name, instructor1.role)
@@ -120,7 +120,7 @@ end
 Code snippet:
 
 ```
-describe '/#edit' do
+describe '#edit' do
     it 'renders edit page' do
       stub_current_user(instructor1, instructor1.role.name, instructor1.role)
       allow(AssignmentQuestionnaire).to receive(:where).with(any_args)
@@ -134,7 +134,7 @@ end
 3. update
 Code snippet:
 ```
-describe '/#update' do
+describe '#update' do
     context 'when profile is saved successfully' do
       it 'shows a success flash message and redirects to profile#edit page' do
         stub_current_user(instructor1, instructor1.role.name, instructor1.role)
