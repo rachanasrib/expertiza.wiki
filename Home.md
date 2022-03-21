@@ -31,6 +31,7 @@ The code of the controller can be found [here](https://github.com/rachanasrib/ex
 ### Test Frame for submission records controller
 In the case of controllers, unit testing is about testing the functional logic.
 1. index - This action fetches all the submission records of a particular team id coming in the request.  
+</br>
 Code snippet:
 ```
 describe '#index' do
@@ -45,6 +46,7 @@ describe '#index' do
 end
 ```
 2. action_allowed? - This action check is invoked before any of the actions in the submission records controller. It checks whether to allow/ refuse the action for the current user. Action is allowed for the current user if the user is admin/ instructor who instructs the current assignment/ TA of the course which current assignment belongs to.  
+</br>
 Code snippet:
 ```
 describe '#action_allowed?' do
@@ -102,6 +104,7 @@ end
 
 ### Test Frame for profile controller
 1. action_allowed? - It checks if a user is logged in or not.  
+</br>
 Code snippet:
 ```
 describe '#action_allowed?' do
@@ -120,6 +123,7 @@ describe '#action_allowed?' do
 end
 ```
 2. edit - This action is called in the process of editing a profile.  
+</br>
 Code snippet:
 
 ```
@@ -135,6 +139,7 @@ describe '#edit' do
 end
 ```
 3. update - This action is called in the process of updating a profile.  
+</br>
 Code snippet:
 ```
 describe '#update' do
