@@ -203,3 +203,5 @@ A video of all tests running can be seen [here](https://drive.google.com/file/d/
 The main repository can be found [here](https://github.com/expertiza/expertiza)  
 
 The forked git repository for this project can be found [here](https://github.com/rachanasrib/expertiza/tree/controller-testcases)
+
+The pull request can be found [here](https://github.com/expertiza/expertiza/pull/2330)
