@@ -10,6 +10,7 @@ This Expertiza OSS project E2208 is adding unit tests for submission_records_con
 submission_records_controller.rb, submission_records_controller_spec.rb, profile_controller.rb, profile_controller_spec.rb
 
 ### Running Tests
+Run the redis server and then use the commands below to run test cases for each of the controllers:  
 ```
   rspec ./spec/controllers/submission_records_controller_spec.rb
   rspec ./spec/controllers/profile_controller_spec.rb
