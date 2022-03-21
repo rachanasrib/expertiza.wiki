@@ -20,14 +20,14 @@ The code of the controller can be found [here](https://github.com/rachanasrib/ex
 * index
 
 ### Profile Controller Methods
-The code of the controller can be found here. The methods are:
+The code of the controller can be found [here](https://github.com/rachanasrib/expertiza/blob/controller-testcases/app/controllers/profile_controller.rb). The methods are:
 * action_allowed?
 * edit
 * update
 
 ### Test Frame for submission records controller
 In the case of controllers, unit testing is about testing the functional logic.
-1. index 
+1. index  
 Code snippet:
 ```
 describe '#index' do
@@ -41,7 +41,7 @@ describe '#index' do
     end
 end
 ```
-2. action_allowed?
+2. action_allowed?  
 Code snippet:
 ```
 describe '#action_allowed?' do
@@ -98,7 +98,7 @@ end
 ```
 
 ### Test Frame for profile controller
-1. action_allowed?
+1. action_allowed?  
 Code snippet:
 ```
 describe '#action_allowed?' do
@@ -116,7 +116,7 @@ describe '#action_allowed?' do
     end
 end
 ```
-2. edit
+2. edit  
 Code snippet:
 
 ```
@@ -131,7 +131,7 @@ describe '#edit' do
     end
 end
 ```
-3. update
+3. update  
 Code snippet:
 ```
 describe '#update' do
@@ -189,8 +189,8 @@ end
 The total coverage of the test is xxx%
 
 ## Related Links
-A video of all tests running can be seen [here](https://drive.google.com/file/d/1RxyzDXOfrVPjQ8ShC8c6G23Pa4ABiPTA/view)
+A video of all tests running can be seen [here](https://drive.google.com/file/d/1RxyzDXOfrVPjQ8ShC8c6G23Pa4ABiPTA/view)  
 
-The main repository can be found [here](https://github.com/expertiza/expertiza)
+The main repository can be found [here](https://github.com/expertiza/expertiza)  
 
 The forked git repository for this project can be found [here](https://github.com/rachanasrib/expertiza/tree/controller-testcases)
