@@ -16,6 +16,7 @@ submission_records_controller.rb, submission_records_controller_spec.rb, profile
 ```
 
 ## Test Plan
+We started by setting up the Expertiza development environment and running the limited test cases already available for profile_controller. We wrote test cases to cover all the required methods under submission_records_controller and profile_controller.
 ### Submission Records Controller Methods
 The code of the controller can be found [here](https://github.com/rachanasrib/expertiza/blob/controller-testcases/app/controllers/submission_records_controller.rb). The methods are:
 * action_allowed?
