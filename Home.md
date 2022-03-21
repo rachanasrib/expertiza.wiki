@@ -123,7 +123,7 @@ describe '#action_allowed?' do
     end
 end
 ```
-2. edit - This action is called in the process of editing a profile.  
+2. edit - This action is called in the process of editing a profile. It renders the corresponding edit view.    
   
 Code snippet:
 
@@ -139,7 +139,7 @@ describe '#edit' do
     end
 end
 ```
-3. update - This action is called in the process of updating a profile.  
+3. update - This action is called in the process of updating a profile. A success or error message is flashed depending on the case that a profile is successfully updated or not. And finally there is a redirect to the edit page.      
   
 Code snippet:
 ```
